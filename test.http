@@ -1,0 +1,17 @@
+GET http://localhost:3001/
+
+###
+
+GET http://localhost:3001/profil
+
+###
+
+GET http://localhost:3001/mata-kuliah
+
+###
+
+GET http://localhost:3001/kontak
+
+###
+
+GET http://localhost:3001/halaman-tidak-ada
